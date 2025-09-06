@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Is this object symmetrical or not?<br><img width='30%' src='./question/1.png'>",
+    "options": ["Yes", "No"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Is this object symmetrical or not?<br><img width='30%' src='./question/2.png'>",
+    "options": ["Yes", "No"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Is this object symmetrical or not?<br><img width='30%' src='./question/3.png'>",
+    "options": ["Yes", "No"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Is this object symmetrical or not?<br><img width='30%' src='./question/4.png'>",
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Is this object symmetrical or not?<br><img width='30%' src='./question/5.png'>",
+    "options": ["Yes", "No"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Which transformation is used in making different types of floor tiles?",
+    "options": ["Rotation", "Translation", "Reflection", "All of the above"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q7",
+    "question": "A pattern that looks the same after sliding is called?",
+    "options": ["Reflection of symmetry", "Rotational symmetry", "Translation symmetry", "Line symmetry"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8",
+    "question": "What type of symmetry pattern is shown in the following diagram?<br><img width='30%' src='./question/10.png'>",
+    "options": ["Reflection", "Translation", "Rotation", "None"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9",
+    "question": "What type of symmetry pattern is shown in the following diagram?<br><img width='30%' src='./question/6.png'>",
+    "options": ["Reflection", "Translation", "Rotation", "A and C both"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q10",
+    "question": "What type of symmetry pattern is shown in the following diagram?<br><img width='30%' src='./question/7.png'>",
+    "options": ["Reflection", "Translation", "Rotation", "A and C both"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q11",
+    "question": "What type of symmetry pattern is shown in the following diagram?<br><img width='50%' src='./question/8.png'>",
+    "options": ["Reflection", "Translation", "Rotation", "A and B both"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "What type of symmetry pattern is shown in the following diagram?<br><img width='30%' src='./question/9.png'>",
+    "options": ["Reflection", "Translation", "Rotation", "A and C both"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Symmetrical objects can not be flipped.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Non-symmetrical objects may have rotational symmetry.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "________ objects are irregular in shape.",
+    "options": ["symmetrical objects", "Non-symmetrical objects", "Symmetric patterns", "None"],
+    "correct": 1
+  }
+]
